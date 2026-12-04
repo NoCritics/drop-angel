@@ -1,0 +1,30 @@
+# Build outputs (keep ONLY the 3 frozen production contract artifacts tracked for fresh-clone Rust/Docker builds!)
+/cli/target/
+/contracts/out/*
+!/contracts/out/SafeWrapper.json
+!/contracts/out/DropAngelDelegate.json
+!/contracts/out/prod.standard-json.json
+/contracts/cache/
+/contracts/broadcast/
+/contracts/node_modules/
+
+# Local user profiles & private session notes
+drop-angel-profile.toml
+.remember/
+reports/
+research_notes/
+RESEARCH.md
+
+# Secrets & keystores (NEVER commit keys or use .env for private keys)
+.env
+.env.*
+env.txt
+*.key
+*.keystore
+*.json.secret
+evidence_*.json
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.swp

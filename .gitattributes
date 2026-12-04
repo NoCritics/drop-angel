@@ -1,0 +1,7 @@
+# Enforce LF line endings on Solidity sources so deterministic compiler metadata/bytecode hashes
+# match identically across Windows, macOS, and Linux checkouts.
+*.sol text eol=lf
+*.rs text eol=lf
+*.toml text eol=lf
+*.mjs text eol=lf
+Dockerfile text eol=lf

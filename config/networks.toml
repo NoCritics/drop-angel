@@ -1,0 +1,101 @@
+# Verified network & Variational Omni protocol registry (as of December 3, 2026)
+# NEVER trust a $VAR contract address from a single link — verify across at least two
+# official Variational channels (docs.variational.io + verified X/Discord/Telegram) before setting.
+
+[arbitrum_one]
+name = "Arbitrum One"
+chain_id = 42161
+rpc_http = "https://arb1.arbitrum.io/rpc"
+sequencer_rpc = "https://arb1-sequencer.arbitrum.io/rpc"
+sequencer_feed_ws = "wss://arb1-feed.arbitrum.io/feed"
+fast_feed_ws = "wss://arb1-txfeed.arbitrum.io/"
+fast_feed_tickets = "0x451DD62C26b753d07d6104aaC6865AaE73a6A598"
+fast_feed_payment_token = "0x004B506865409877C9fA29bfb1ebA929984B9bbC" # USDG (6 decimals, min 17 USDG / 24h)
+usdc = "0xaf88d065e77c8cC2239327C5EDb3A432268e5831" # Native Circle FiatTokenV2_2 (name="USD Coin", version="2")
+usdc_eip712_name = "USD Coin"
+usdc_eip712_version = "2"
+permit2 = "0x000000000022D473030F116dDEE9F6B43aC78BA3"
+multicall3 = "0xcA11bde05977b3631167028862bE2a173976CA11"
+
+# Variational Omni Mainnet Contracts (verified via docs.variational.io + Sourcify + RPC)
+variational_settlement_pool_factory = "0x0F820B9afC270d658a9fD7D16B1Bdc45b70f074C"
+variational_settlement_pool_impl = "0x8db6c8B7a085C3839e93EB8DaD45b93FB1ef5836"
+variational_oracle = "0x84BE56470d45b7f6629A66A219a38681F6BA6172"
+variational_lazy_pool_helper = "0x41d676E5c1a49BeF69dA0f17Cb672C10184a3311"
+variational_olp_vault = "0x74bBBb0E7F0bAd6938509Dd4B556a39A4Db1F2Cd"
+variational_treasury = "0x5e91b40467fb8902c46a7b6cb90482363188d645"
+variational_deployers = [
+  "0x8e4d1Ad423E4f37600CdA314fD3d99629CeAEABF"
+]
+
+# UNCONFIRMED / TBD as of Dec 3, 2026 — keep empty until verified on two official channels!
+var_token = ""
+var_distributor = ""
+known_spoof_tokens = [
+  "0x3a050fd9cc79d0d9f22eb0da381dcd6f1e238f95",
+  "0xc57e05864C855c78E28834F2e5028403e22DeAea"
+]
+
+[arbitrum_sepolia]
+name = "Arbitrum Sepolia"
+chain_id = 421614
+rpc_http = "https://sepolia-rollup.arbitrum.io/rpc"
+sequencer_rpc = "https://sepolia-rollup.arbitrum.io/rpc"
+sequencer_feed_ws = "wss://sepolia-rollup.arbitrum.io/feed"
+fast_feed_ws = "wss://sepolia-rollup-txfeed.arbitrum.io"
+fast_feed_tickets = "0x6f940179448e0a1C7BD8cfCB787555eb85cFC879"
+fast_feed_payment_token = "0xca202b90454Db321256Cd84531Dd4929561d1e00" # TEST (6 decimals, min 17 TEST / 10m round)
+usdc = "0x9BCEAEFF23c7873e2A2F1094666Fcc445b4A6CE4" # Variational Testnet TestUSDC (TUSDC)
+usdc_eip712_name = "TestUSDC"
+usdc_eip712_version = "2"
+permit2 = "0x000000000022D473030F116dDEE9F6B43aC78BA3"
+multicall3 = "0xcA11bde05977b3631167028862bE2a173976CA11"
+
+# Variational Omni Testnet Contracts (verified live on Arbitrum Sepolia Dec 3, 2026)
+variational_settlement_pool_factory = "0x8678e3D055E5c3e7d94f51E7b430671d85037e2C"
+variational_settlement_pool_impl = "0x33Aa42BBc1DBA851bf4413c1f4513e06b30B9595"
+variational_oracle = "0xAe52f5cc793D35f238119d8a6e2A4a12B5E14560"
+variational_lazy_pool_helper = "0x3e9645A1331809Ad4eC15F505b31e12bB05421E3"
+variational_olp_vault = ""
+variational_treasury = ""
+variational_deployers = [
+  "0xC27e00dE4eFAfFA60B6B008C4520517ed00294cb",
+  "0x2A5c455927a1d97b835E4A07376cD1D42766edaB"
+]
+
+# Set to your deployed MockVAR address when running Sepolia war-games
+var_token = ""
+var_distributor = ""
+known_spoof_tokens = [
+  "0xFDf2531E3628A9Cf12c04c834BdA92EAe5B37DE8" # Fake bonding-curve "Variational (VAR)" on Sepolia
+]
+
+[ethereum_mainnet]
+name = "Ethereum Mainnet (Read-Only Triage & L1 Contingency)"
+chain_id = 1
+rpc_http = "https://ethereum-rpc.publicnode.com"
+sequencer_rpc = "https://rpc.flashbots.net/fast"
+sequencer_feed_ws = ""
+fast_feed_ws = ""
+fast_feed_tickets = ""
+fast_feed_payment_token = ""
+usdc = "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+usdc_eip712_name = "USD Coin"
+usdc_eip712_version = "2"
+permit2 = "0x000000000022D473030F116dDEE9F6B43aC78BA3"
+multicall3 = "0xcA11bde05977b3631167028862bE2a173976CA11"
+variational_settlement_pool_factory = ""
+variational_settlement_pool_impl = ""
+variational_oracle = ""
+variational_lazy_pool_helper = ""
+variational_olp_vault = ""
+variational_treasury = ""
+variational_deployers = [
+  "0x8e4d1Ad423E4f37600CdA314fD3d99629CeAEABF"
+]
+var_token = ""
+var_distributor = ""
+known_spoof_tokens = [
+  "0x3a050fd9cc79d0d9f22eb0da381dcd6f1e238f95",
+  "0xc57e05864C855c78E28834F2e5028403e22DeAea"
+]

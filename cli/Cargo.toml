@@ -1,0 +1,49 @@
+[package]
+name = "drop-angel"
+version = "0.1.0"
+edition = "2021"
+description = "Local-only, zero-ETH-funding EIP-7702 & Arbitrum PGA/Fast-Feed rescue toolkit for Variational Omni ($VAR & USDC)"
+license = "MIT"
+
+[dependencies]
+alloy = { version = "1", features = [
+    "consensus",
+    "contract",
+    "eips",
+    "k256",
+    "network",
+    "providers",
+    "rpc-types",
+    "signer-keystore",
+    "signer-local",
+    "signer-mnemonic",
+    "signers",
+    "sol-types",
+    "transports",
+    "transport-http",
+    "transport-ws",
+] }
+anyhow = "1"
+base64 = "0.22"
+bytes = "1"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"] }
+futures-util = "0.3"
+hex = "0.4"
+memchr = "2"
+rand = "0.8"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "http2"] }
+rpassword = "7"
+rustls = { version = "0.23", default-features = false, features = ["ring"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+tokio-tungstenite = { version = "0.26", features = ["rustls-tls-webpki-roots"] }
+toml = "0.8"
+zeroize = { version = "1", features = ["derive"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

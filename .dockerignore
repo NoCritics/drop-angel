@@ -1,0 +1,8 @@
+.git
+env.txt
+*.key
+*.json.bak
+cli/target
+contracts/node_modules
+contracts/cache
+contracts/broadcast
